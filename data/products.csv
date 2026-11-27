@@ -1,0 +1,33 @@
+product_id,name,active_ingredient,strength,form,units_per_pack,needs_fridge
+P001,Panadol Extra 24 tab,Paracetamol + Caffeine,500/65 mg,tablet,24,no
+P002,Augmentin 1 g 14 tab,Amoxicillin + Clavulanate,875/125 mg,tablet,14,no
+P003,Brufen 400 mg 30 tab,Ibuprofen,400 mg,tablet,30,no
+P004,Concor 5 mg 30 tab,Bisoprolol,5 mg,tablet,30,no
+P005,Glucophage 850 mg 50 tab,Metformin,850 mg,tablet,50,no
+P006,Nexium 40 mg 14 tab,Esomeprazole,40 mg,tablet,14,no
+P007,Cataflam 50 mg 20 tab,Diclofenac potassium,50 mg,tablet,20,no
+P008,Antinal 200 mg 24 cap,Nifuroxazide,200 mg,capsule,24,no
+P009,Flagyl 500 mg 20 tab,Metronidazole,500 mg,tablet,20,no
+P010,Zithromax 500 mg 3 tab,Azithromycin,500 mg,tablet,3,no
+P011,Ventolin Inhaler 100 mcg,Salbutamol,100 mcg,inhaler,1,no
+P012,Telfast 180 mg 20 tab,Fexofenadine,180 mg,tablet,20,no
+P013,Otrivin 0.1% Nasal Spray,Xylometazoline,0.1%,spray,1,no
+P014,Comtrex 20 tab,Paracetamol + Chlorphenamine + Pseudoephedrine,500/2/30 mg,tablet,20,no
+P015,Vitacid C 1000 mg 10 eff,Vitamin C,1000 mg,effervescent,10,no
+P016,Omega 3 Plus 30 cap,Omega-3,1000 mg,capsule,30,no
+P017,Lantus SoloStar 100 IU/ml,Insulin glargine,100 IU/ml,pen,1,yes
+P018,Amaryl 2 mg 30 tab,Glimepiride,2 mg,tablet,30,no
+P019,Crestor 10 mg 28 tab,Rosuvastatin,10 mg,tablet,28,no
+P020,Rosuvast 10 mg 30 tab,Rosuvastatin,10 mg,tablet,30,no
+P021,Daflon 500 mg 30 tab,Diosmin + Hesperidin,450/50 mg,tablet,30,no
+P022,Congestal 20 tab,Paracetamol + Pseudoephedrine + Chlorphenamine,650/60/4 mg,tablet,20,no
+P023,Panadol Cold & Flu 24 tab,Paracetamol + Phenylephrine,500/5 mg,tablet,24,no
+P024,Voltaren Emulgel 50 g,Diclofenac diethylamine,1%,gel,1,no
+P025,Solpadeine 24 tab,Paracetamol + Codeine + Caffeine,500/8/30 mg,tablet,24,no
+P026,Augmentin 457 mg Susp 70 ml,Amoxicillin + Clavulanate,400/57 mg/5ml,suspension,1,no
+P027,Kapron 500 mg 20 tab,Ciprofloxacin,500 mg,tablet,20,no
+P028,Mucosolvan Syrup 100 ml,Ambroxol,15 mg/5ml,syrup,1,no
+P029,Strepsils 24 loz,Amylmetacresol + Dichlorobenzyl alcohol,0.6/1.2 mg,lozenge,24,no
+P030,Milga 20 tab,Benfotiamine + B6,100/100 mg,tablet,20,no
+P031,PANADOL EXTRA 24TAB.,Paracetamol + Caffeine,500/65 mg,tablet,24,no
+P032,Ferrotron 30 cap,Ferrous sulphate + Folic acid,150/0.5 mg,capsule,30,no

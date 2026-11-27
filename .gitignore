@@ -1,0 +1,4 @@
+node_modules/
+.orders/
+reader/read_list
+.DS_Store

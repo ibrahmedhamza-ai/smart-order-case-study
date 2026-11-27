@@ -1,0 +1,170 @@
+/* Pulse look: quieter, denser, less text. Loaded after styles.css so it only overrides. */
+.page{padding-top:14px}
+.titlebar{margin:2px 0 10px;align-items:center}
+details.more{display:none}
+h1{font-size:22px}
+/* one-line status strip instead of the yellow banner */
+.strip{display:flex;align-items:center;flex-wrap:wrap;gap:2px 0;font-size:14px;color:var(--muted);margin:-4px 0 12px}
+.strip b{color:var(--head)}.strip .sep{margin:0 8px;color:#CBD5E1}
+.strip.hot{color:var(--teal-d)}
+/* compact KPI tiles */
+.kpis{gap:10px;margin-bottom:12px}
+.kpi{padding:10px 14px;border-radius:10px;box-shadow:none}
+.kl{font-size:12px;font-weight:500;color:var(--muted)}
+.kv{font-size:20px;line-height:1.2;margin:1px 0}
+.kn{font-size:12px}
+/* tabs, cards */
+.tabs{margin-bottom:12px}.tab{padding:9px 14px}
+.card{padding:14px 16px;border-radius:10px;box-shadow:none;margin-bottom:12px}
+.cardhead{margin-bottom:8px;align-items:center}.cardhead p{margin:0}
+.callout{padding:8px 14px;border-radius:10px;margin-bottom:12px}
+.paperbar{padding:10px 14px;margin-bottom:12px;border-radius:10px}
+.paperbar .dropicon{width:38px;height:38px;border-radius:10px}
+/* dense tables */
+.grid th{font-size:11.5px;text-transform:none;letter-spacing:0;font-weight:700;color:var(--muted);padding:7px 10px}
+.grid td{padding:7px 10px;vertical-align:middle}
+.grid.compact td{padding:6px 10px}
+.grid tbody tr:hover td{background:#FAFCFC}
+.flags{margin-top:2px}
+.why{max-width:300px;font-size:13px;color:var(--muted);white-space:normal}
+.basis{white-space:nowrap}
+.whyfull{margin:0 0 10px;font-size:13px;color:var(--text)}
+.qty button{height:28px}.qty input{height:28px}
+/* plan cards */
+.plancard{padding:12px 14px;border-radius:10px}
+.pv{font-size:20px}
+.pd{font-size:12.5px}
+.pstats{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.pstats b{color:var(--head)}
+details.how{margin:-4px 0 12px;font-size:13px;color:var(--muted)}
+details.how summary{cursor:pointer;color:var(--teal-d);font-weight:500;width:max-content}
+details.how p{margin:6px 0 0;max-width:900px}
+.supplier .shead{margin-bottom:6px}.slogo{width:36px;height:36px;border-radius:9px}
+.seta b{font-size:15px}
+.warnline{padding:6px 12px;font-size:13px;margin:6px 0}
+/* info dot + tooltip */
+.tip{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;border:1px solid #CBD5E1;color:var(--muted);font:700 10px/1 Georgia,serif;font-style:italic;cursor:help;vertical-align:1px;flex:none}
+.tip:hover,.tip:focus-visible{border-color:var(--teal);color:var(--teal-d);outline:none}
+.guess:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
+#tipbox{position:fixed;z-index:60;max-width:320px;padding:8px 11px;border-radius:10px;background:rgba(31,41,55,.94);color:#fff;font-size:13px;line-height:1.4;pointer-events:none;opacity:0;transform:translateY(2px);transition:opacity .12s ease-out,transform .12s ease-out}
+#tipbox.show{opacity:1;transform:none}
+/* press feedback on pointer-down (instant), visible keyboard focus */
+.btn,.tab,.plancard,.chev,.qty button{transition:transform .1s ease-out,background-color .15s,box-shadow .15s}
+.btn:active:not(:disabled),.qty button:active,.plancard:active{transform:scale(.97)}
+.btn:focus-visible,.tab:focus-visible,.plancard:focus-visible,.chev:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.sticky{padding:10px 24px;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(16px) saturate(180%);backdrop-filter:blur(16px) saturate(180%)}
+.fl b{font-size:19px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation-duration:.01ms!important}.btn:active,.plancard:active,.qty button:active{transform:none}}
+@media (prefers-reduced-transparency:reduce){.sticky{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media (max-width:720px){
+  .strip{font-size:13px}
+  .why{max-width:none}
+  .sticky{padding:10px 16px}
+}
+.strip .guess{margin-left:6px}
+/* Dr. Mona's review */
+.page.review{max-width:720px}
+.rhead{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;flex-wrap:wrap;margin:4px 0 12px}
+.rsum .big{font-size:30px;font-weight:800;color:var(--teal-d);line-height:1.1}
+.rsum .rtotal{padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.rgrid b{font-size:15px}
+.kl{font-size:12px;font-weight:700;color:var(--muted)}
+h2 .count{display:inline-block;background:#FEF3C7;color:#92400E;border-radius:999px;font-size:12px;padding:0 8px;margin-left:4px;vertical-align:middle}
+ul.eye{list-style:none;margin:8px 0 0;padding:0}
+ul.eye li{display:flex;gap:10px;padding:10px 0;border-top:1px solid #EEF1F4}
+ul.eye li:first-child{border-top:0}
+.dot{width:8px;height:8px;border-radius:50%;margin-top:7px;flex:none;background:#94A3B8}
+.dot.amber{background:var(--amber)}.dot.red{background:var(--red)}.dot.purple{background:var(--purple)}.dot.teal{background:var(--teal)}
+.rsup summary{cursor:pointer;list-style:none}.rsup summary::-webkit-details-marker{display:none}
+.rsup summary::after{content:'\203A';float:right;color:var(--muted);transition:transform .15s}.rsup[open] summary::after{transform:rotate(90deg)}
+.rsup table{margin-top:8px}
+@media (max-width:720px){.rgrid{grid-template-columns:1fr 1fr}.sticky.review .fr .btn.outline{display:inline-block}.sticky.review .fr{flex-wrap:nowrap}.sticky.review .fr .btn{flex:1}}
+/* Dr. Mona while Karim is preparing */
+.page.review.watch{padding-bottom:40px}
+.wstatus .wlead{display:flex;gap:12px;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.wav{width:40px;height:40px;border-radius:50%;background:#DBEAFE;color:#1D4ED8;display:grid;place-items:center;font-weight:800;flex:none}
+.wlead b{font-size:16px;color:#1f2937}
+.wsteps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0 0 16px;padding:0}
+.wsteps li{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;font-size:12px;line-height:1.25;color:var(--muted)}
+.wsteps li::before{content:'';position:absolute;top:11px;right:50%;width:100%;height:2px;background:var(--line)}
+.wsteps li:first-child::before{display:none}
+.wsteps li.done::before,.wsteps li.cur::before{background:var(--teal)}
+.wsteps i{position:relative;z-index:1;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#EEF1F4;color:var(--muted);font:700 12px/1 Tajawal,system-ui,sans-serif;margin-bottom:5px}
+.wsteps li.done i{background:var(--teal);color:#fff}
+.wsteps li.cur i{background:#fff;box-shadow:inset 0 0 0 2px var(--teal);color:var(--teal-d)}
+.wsteps li.done span,.wsteps li.cur span{color:var(--head);font-weight:500}
+.wmore{margin:6px 0 0}
+.wtake{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.wtake p{margin:4px 0 0;max-width:460px}
+.wlist{margin:4px 0 0;padding-left:18px;font-size:14px}.wlist li{margin-bottom:4px}
+.dialog.smalldlg{width:min(480px,calc(100vw - 32px))}
+.callout.takeover{background:#EFF6FF;border-color:#BFDBFE}
+.chip.blue{white-space:nowrap}
+/* Not ordering tonight: headline + the arithmetic */
+.grid .why.reason{max-width:460px}
+.reason .rh{display:block;color:var(--head);font-size:13.5px;font-weight:700}
+.reason .rt{font-size:13px;color:var(--muted);line-height:1.45;margin-top:1px}
+/* Mona: each supplier order opens to its lines */
+.rorders{margin-top:10px;border-top:1px solid var(--line)}
+.rord{border-bottom:1px solid #EEF1F4}
+.rord:last-child{border-bottom:0}
+.rord summary{display:flex;align-items:center;gap:12px;padding:12px 0;cursor:pointer;list-style:none}
+.rord summary::-webkit-details-marker{display:none}
+.rord summary::after{content:'\203A';color:var(--muted);font-size:20px;line-height:1;transition:transform .15s;flex:none;width:12px;text-align:center}
+.rord[open] summary::after{transform:rotate(90deg)}
+.rom{flex:1;min-width:0}.rom b{color:var(--head)}
+.rot{color:var(--head);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rlines{list-style:none;margin:0 0 12px;padding:4px 14px;background:#F8FAFB;border-radius:10px}
+.rlines li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-top:1px solid #EEF1F4;font-size:14px}
+.rlines li:first-child{border-top:0}
+.rlm{min-width:0}.rlm span{color:var(--head);font-weight:500}
+.rlt,.rsub span:last-child,.rsum2 b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.rlines li.rsub{padding:4px 0;font-size:13px;color:var(--muted)}
+.rlines li.rsub+li.rsub{border-top:0}
+.rlines li.rsum2{border-top:1px solid var(--line);font-weight:700;color:var(--head)}
+.rsum2 b{color:var(--teal-d)}
+/* Dr. Mona on desktop/tablet (phones keep the single-column review above) */
+.mcols{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px;align-items:start}
+.mside{position:sticky;top:16px}
+.mside .card:last-child,.mcols>.card{margin-bottom:0}
+.mdesk.watch{padding-bottom:48px}
+.mdesk h2{font-size:17px;margin:0}
+.msup .cardhead{margin-bottom:6px}.msup .cardhead p{margin:2px 0 0}
+.mrow{display:grid;grid-template-columns:minmax(0,2.2fr) 70px minmax(0,1fr) minmax(0,1.1fr) 130px 20px;gap:12px;align-items:center;padding:12px 10px}
+.mrow .r{text-align:right}
+.mhd{padding:7px 10px;background:#F8FAFB;border-radius:8px;font-size:11.5px;font-weight:700;color:var(--muted)}
+.mord{border-bottom:1px solid #EEF1F4}
+.mord summary.mrow{display:grid;cursor:pointer;border-radius:8px}
+.mord summary.mrow:hover{background:#FAFCFC}
+.mord summary.mrow::after{grid-column:6;justify-self:center}
+.mord summary b{color:var(--head)}
+.mord summary span{color:var(--text);font-size:14px}
+.mord .rlines{margin:0 10px 12px}
+.mft{border-top:0;font-size:14px;color:var(--head)}.mft b.r{color:var(--teal-d);font-size:16px}
+.mstatus{display:flex;align-items:center;gap:32px}
+.mstatus .wlead{border-bottom:0;padding:0;margin:0;flex:0 0 auto;max-width:360px}
+.mstatus .wsteps{flex:1;margin:0}
+.mtake p{margin:6px 0 14px}.mtake .btn{width:100%}
+@media (max-width:1100px){
+  .mcols{grid-template-columns:minmax(0,1fr) 300px}
+  .mrow{grid-template-columns:minmax(0,2fr) 44px minmax(0,1fr) minmax(0,1fr) 110px 16px;gap:8px}
+  .mstatus{flex-direction:column;align-items:stretch;gap:14px}
+  .mstatus .wlead{max-width:none}
+}
+@media (max-width:900px){
+  .mcols{grid-template-columns:1fr}
+  .mside{position:static;order:-1}
+  .mdesk .kpis{grid-template-columns:1fr 1fr}
+}
+.mord summary.mrow{padding:12px 10px}
+.mrow>span::first-letter{text-transform:uppercase}
+.mstatus .wlead{max-width:420px}
+/* order progress on the review, edit and placed screens */
+.rsteps{padding:14px 16px 12px}
+.rsteps .wsteps{margin:0}
+.wsteps li.skip::before{background:var(--teal)}
+.wsteps li.skip i{background:#EEF1F4;color:var(--muted)}
+
+.menu .share-order{width:100%;border:0;background:transparent;color:var(--teal-d);text-align:left;padding:9px 10px;border-radius:8px;cursor:pointer}
+.menu .share-order:is(:hover,:focus-visible){background:var(--teal-50)}
+.linkbox{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:14px}

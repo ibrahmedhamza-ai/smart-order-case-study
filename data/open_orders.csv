@@ -1,0 +1,3 @@
+order_date,supplier_id,product_id,packs,expected_delivery,status
+2026-11-21,S1,P002,10,2026-11-24,"accepted, not delivered"
+2026-11-21,S1,P005,12,2026-11-24,"accepted, not delivered"

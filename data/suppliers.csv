@@ -1,0 +1,8 @@
+supplier_id,name,type,min_order_egp,delivery_fee_egp,delivery_days,promised_lead_time_days,actual_avg_lead_time_days_90d,lines_cancelled_after_accept_pct_90d,payment_terms
+S1,Nile Med Distribution,distributor,1500,0,Sun Tue Thu,1,1.2,4,cash or 30-day credit
+S2,Delta Pharma Supply,distributor,1000,0,Daily,1,2.6,31,cash only
+S3,Cairo Drug Co.,distributor,2500,0,Sat Mon Wed,1,1.1,3,"cash, wallet or 45-day credit"
+S4,Sinai Medical,distributor,800,35,Daily,1,1.4,9,cash or wallet
+S5,Pyramids Health,distributor,3000,0,Sun Wed,2,2.1,2,cash or 60-day credit
+S6,Al-Rahma Pharmacy (P2P seller),p2p,300,25,On request,1,1.8,12,wallet only
+S7,Al-Salam Pharmacy (P2P seller),p2p,200,25,On request,1,1.5,6,wallet only
